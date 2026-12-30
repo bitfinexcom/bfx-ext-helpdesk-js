@@ -17,9 +17,9 @@
  */
 'use strict'
 
-const got = require('got')
 const crypto = require('node:crypto')
 const Bourne = require('@hapi/bourne')
+const { default: got } = require('got')
 const { RESTful } = require('./restful')
 
 /**
@@ -108,7 +108,7 @@ const got4hd = got.extend({
   ],
   pagination: {
     backoff: 250,
-    paginate: (response) => {
+    paginate: ({ response }) => {
       const searchParams = {
         offset: response?.request?.options?.searchParams.has('offset')
           ? +response?.request?.options?.searchParams.get('offset')

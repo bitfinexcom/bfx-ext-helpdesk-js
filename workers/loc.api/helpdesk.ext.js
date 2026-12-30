@@ -24,8 +24,8 @@
  */
 
 const util = require('node:util')
-const { Api } = require('bfx-wrk-api')
 const Bourne = require('@hapi/bourne')
+const { Api } = require('@bitfinex/bfx-wrk-api')
 const { RESTful } = require('../../facilities/restful')
 const { Validator } = require('../../facilities/validator')
 

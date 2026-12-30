@@ -23,8 +23,8 @@
  * @file
  */
 
-const { WrkApi } = require('bfx-wrk-api')
 const { got4hd } = require('../facilities/got4hd')
+const { WrkApi } = require('@bitfinex/bfx-wrk-api')
 const { RESTful } = require('../facilities/restful')
 const { Scheduler } = require('../facilities/scheduler')
 
